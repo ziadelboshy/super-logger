@@ -1,6 +1,6 @@
 # Super Logger
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Dependency](https://img.shields.io/badge/watchdog-powered-1f6feb)](https://github.com/gorakhargosh/watchdog)
 
@@ -28,7 +28,7 @@
 Clone the repository, enter it, and install the package:
 
 ```shell
-git clone <your-repository-url>
+git clone https://github.com/ziadelboshy/super-logger.git
 cd super-logger
 python -m pip install .
 ```
